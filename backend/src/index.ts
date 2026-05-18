@@ -1,8 +1,8 @@
-const express = require('express')
-const cors = require('cors')
-require('dotenv').config()
+import express from 'express'
+import cors from 'cors'
+import 'dotenv/config'
 
-const authRoutes = require('./routes/auth.routes')
+import authRoutes from './routes/auth.routes.js'
 
 const app = express()
 
@@ -11,11 +11,11 @@ app.use(express.json())
 
 app.use('/api/auth', authRoutes)
 
-app.get('/', (req, res) => {
+app.get('/', (_req, res) => {
   res.json({ message: '🪺 Nido API funcionando' })
 })
 
-const PORT = process.env.PORT || 3000
+const PORT = process.env.PORT ?? 3000
 
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`)
