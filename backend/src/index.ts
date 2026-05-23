@@ -1,13 +1,12 @@
-const express = require('express')
-const path = require('path')
-const cors = require('cors')
-require('dotenv').config({ path: path.join(__dirname, '../.env') })
+import express from 'express'
+import cors from 'cors'
+import 'dotenv/config'
 
-const authRoutes = require('./routes/auth.routes')
-const categoryRoutes = require('./routes/category.routes')
-const accountRoutes = require('./routes/account.routes')
-const transactionRoutes = require('./routes/transaction.routes')
-const summaryRoutes = require('./routes/summary.routes')
+import authRoutes from './routes/auth.routes.js'
+import categoryRoutes from './routes/category.routes.js'
+import accountRoutes from './routes/account.routes.js'
+import transactionRoutes from './routes/transaction.routes.js'
+import summaryRoutes from './routes/summary.routes.js'
 
 const app = express()
 
@@ -20,7 +19,7 @@ app.use('/api/accounts', accountRoutes)
 app.use('/api/transactions', transactionRoutes)
 app.use('/api/summary', summaryRoutes)
 
-app.get('/', (req, res) => {
+app.get('/', (_req, res) => {
   res.json({ message: 'Nido API funcionando' })
 })
 
@@ -29,7 +28,7 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: err.message || 'Error en el servidor' })
 })
 
-const PORT = process.env.PORT || 3000
+const PORT = process.env.PORT ?? 3000
 
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`)
