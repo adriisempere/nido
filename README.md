@@ -97,11 +97,11 @@ Every deposit or withdrawal for an investment. Used to calculate real return.
 ## Features
 
 ### Phase 1 — Core
-- [ ] Register and login (JWT)
-- [ ] Add expenses and income
-- [ ] Monthly dashboard: total spent, earned, balance
+- [x] Register and login (JWT)
+- [x] Add expenses and income
+- [x] Monthly dashboard: total spent, earned, balance
 - [ ] Donut chart by category
-- [ ] Transaction history with filters
+- [x] Transaction history with filters
 
 ### Phase 2 — Improvements
 - [ ] Monthly budgets per category with visual alerts
@@ -128,8 +128,8 @@ Every deposit or withdrawal for an investment. Used to calculate real return.
 ## Project Status
 
 | Phase | Status |
-|---|---|
-| Phase 1 — Backend & database | 🟡 In progress |
+|---|---|---|
+| Phase 1 — Backend & database | 🟢 70% complete |
 | Phase 2 — Web frontend | ⬜ Not started |
 | Phase 3 — iOS app | ⬜ Not started |
 | Phase 4 — Deployment | ⬜ Not started |
@@ -144,7 +144,17 @@ Every deposit or withdrawal for an investment. Used to calculate real return.
 
 ### Installation
 ```bash
-# Coming soon
+git clone https://github.com/adriisempere/nido.git
+cd nido/backend
+npm install
+
+# Create database (if not already created)
+# psql -c "CREATE DATABASE nido;"
+
+# Run the schema SQL (see README tables)
+# Then create the 6 tables manually or via migration
+
+npm run dev
 ```
 
 ---
@@ -245,11 +255,11 @@ Cada aportación o retirada en una inversión. Permite calcular la rentabilidad 
 ## Funcionalidades
 
 ### Fase 1 — Core
-- [ ] Registro e inicio de sesión (JWT)
-- [ ] Añadir gastos e ingresos
-- [ ] Dashboard mensual: total gastado, ingresado, balance
+- [x] Registro e inicio de sesión (JWT)
+- [x] Añadir gastos e ingresos
+- [x] Dashboard mensual: total gastado, ingresado, balance
 - [ ] Gráfica de dona por categorías
-- [ ] Historial con filtros por fecha y categoría
+- [x] Historial con filtros por fecha y categoría
 
 ### Fase 2 — Mejoras
 - [ ] Presupuestos mensuales por categoría con alerta visual
@@ -276,8 +286,8 @@ Cada aportación o retirada en una inversión. Permite calcular la rentabilidad 
 ## Estado del proyecto
 
 | Fase | Estado |
-|---|---|
-| Fase 1 — Backend y base de datos | 🟡 En progreso |
+|---|---|---|
+| Fase 1 — Backend y base de datos | 🟢 70% completada |
 | Fase 2 — Web frontend | ⬜ No iniciada |
 | Fase 3 — App iOS | ⬜ No iniciada |
 | Fase 4 — Despliegue | ⬜ No iniciada |
@@ -292,5 +302,15 @@ Cada aportación o retirada en una inversión. Permite calcular la rentabilidad 
 
 ### Instalación
 ```bash
-# Próximamente
+git clone https://github.com/adriisempere/nido.git
+cd nido/backend
+npm install
+
+# Crear la base de datos (si no existe)
+# psql -c "CREATE DATABASE nido;"
+
+# Ejecutar el esquema SQL (ver tablas del README)
+# Luego crear las 6 tablas manualmente o mediante migración
+
+npm run dev
 ```
