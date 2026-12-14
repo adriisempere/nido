@@ -1,5 +1,11 @@
 🇬🇧 [English](#english) | 🇪🇸 [Español](#español)
 - [Changelog](CHANGES.md)
+> **Status:** the backend API (auth, accounts, categories, transactions, monthly summary) is written; web
+> front end, iOS app and investments are not started.
+>
+> **Estado:** la API (acceso, cuentas, categorías, movimientos y resumen mensual) está escrita; faltan el
+> frontend web, la app de iOS y las inversiones.
+
 ---
 
 # English
